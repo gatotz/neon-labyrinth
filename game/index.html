@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON LABYRINTH — Maze Runner</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>NEON<span>LABYRINTH</span></h1>
+    <div id="hud">
+      <div class="stat"><label>LEVEL</label><b id="level">1</b></div>
+      <div class="stat"><label>SCORE</label><b id="score">0</b></div>
+      <div class="stat"><label>GEMS</label><b id="gems">0/0</b></div>
+      <div class="stat"><label>TIME</label><b id="time">0:00</b></div>
+      <div class="stat"><label>LIVES</label><b id="lives">♥♥♥</b></div>
+    </div>
+  </header>
+  <main>
+    <canvas id="game" width="720" height="720"></canvas>
+    <aside>
+      <div class="card">
+        <h2>HOW TO PLAY</h2>
+        <p>Escape the labyrinth. Grab every <em class="gem">◆ gem</em>, dodge the <em class="ghost">sentinels</em>, and reach the <em class="exit">exit portal</em> before time runs out.</p>
+        <ul>
+          <li><kbd>W A S D</kbd> / <kbd>← ↑ ↓ →</kbd> move</li>
+          <li><kbd>Shift</kbd> sprint (stamina)</li>
+          <li>Click / tap a tile to pathfind there</li>
+          <li><kbd>P</kbd> pause &nbsp; <kbd>R</kbd> restart level</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>STAMINA</h2>
+        <div id="stamwrap"><div id="stam"></div></div>
+        <h2 id="best">BEST SCORE 0</h2>
+        <button id="newgame">▶ NEW GAME</button>
+        <button id="pausebtn">⏸ PAUSE</button>
+      </div>
+      <div class="card legend">
+        <div><span class="sw player"></span> You</div>
+        <div><span class="sw ghost"></span> Sentinel (hunts you)</div>
+        <div><span class="sw gem"></span> Gem +100</div>
+        <div><span class="sw exit"></span> Exit portal</div>
+      </div>
+    </aside>
+  </main>
+  <div id="overlay"><div id="overlaybox">
+    <h2 id="ovtitle">NEON LABYRINTH</h2>
+    <p id="ovtext">Ten procedurally generated mazes. Faster clears and every gem earn bonus points. Sentinels get quicker each level.</p>
+    <button id="startbtn">▶ START LEVEL 1</button>
+  </div></div>
+</div>
+<script src="./game.js"></script>
+</body>
+</html>
